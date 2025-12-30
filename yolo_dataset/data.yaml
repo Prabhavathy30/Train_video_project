@@ -1,0 +1,4 @@
+train: C:/Users/Prabh/OneDrive/Desktop/train_video_project/yolo_dataset/images/
+val: C:/Users/Prabh/OneDrive/Desktop/train_video_project/yolo_dataset/images/
+nc: 2
+names: ["door_closed","connector"]
